@@ -3,7 +3,7 @@
 
 package:
   name: r-spls
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 16c045555fa0cc27b3cc29a2c72310dc24b6ab5b26953ea7706fa1d675051184
 
 build:
-  number: 1
+  number: 2
   noarch: generic
   rpaths:
     - lib/R/lib/
